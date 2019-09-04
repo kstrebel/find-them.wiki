@@ -1,0 +1,1 @@
+The count sensor displays how many bombs and how many total orbs are in its range.
