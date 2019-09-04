@@ -1,1 +1,2 @@
-Welcome to the find-them wiki!
+# Introduction
+Find Them is a 3-dimensional puzzle-strategy game. The player spawns in a space with a number of orbs - some of which are okay to touch, and some of which are bombs that will cause the player to lose if they are touched. To figure out which orbs are dangerous, the player can use sensors that will reveal information about orbs within their radius.
